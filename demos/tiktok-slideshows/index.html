@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TikTok Slideshow & Short-Form Portfolio — Hoang Manh Dung</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0b0d13;
+      color: #f3f5fa;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 36px 18px 60px;
+      line-height: 1.5;
+    }
+    .container { max-width: 980px; margin: 0 auto; }
+    header { text-align: center; margin-bottom: 34px; }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 230, 110, 0.14);
+      color: #ffe66e;
+      border: 1px solid rgba(255, 230, 110, 0.35);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 28px; font-weight: 800; margin-bottom: 8px; }
+    .sub { color: #9ea8bd; font-size: 15px; max-width: 620px; margin: 0 auto; }
+
+    .stage {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 44px;
+    }
+    .phone {
+      position: relative;
+      width: 100%;
+      max-width: 360px;
+      aspect-ratio: 9 / 16;
+      border-radius: 26px;
+      overflow: hidden;
+      background: #000;
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.72);
+      border: 2px solid rgba(255, 255, 255, 0.14);
+    }
+    .phone img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      user-select: none;
+    }
+    .nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(15, 17, 24, 0.72);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s;
+    }
+    .nav-btn:hover { background: rgba(255, 255, 255, 0.22); }
+    .nav-prev { left: 12px; }
+    .nav-next { right: 12px; }
+
+    .counter {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: rgba(15, 17, 24, 0.75);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.25);
+      border: none;
+      cursor: pointer;
+      transition: transform 0.15s, background 0.15s;
+    }
+    .dot.active { background: #ffe66e; transform: scale(1.25); }
+
+    h2 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 16px;
+      text-align: center;
+      color: #e6ebf5;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-bottom: 44px;
+    }
+    @media (max-width: 780px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .thumb {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s, border-color 0.15s;
+      background: #141720;
+    }
+    .thumb:hover { transform: translateY(-3px); }
+    .thumb.active { border-color: #ffe66e; }
+    .thumb img { width: 100%; display: block; aspect-ratio: 9 / 16; object-fit: cover; }
+
+    .footer {
+      text-align: center;
+      color: #8c96ab;
+      font-size: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      padding-top: 22px;
+    }
+    a { color: #7db4ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">TikTok Photo Mode · 9:16 Carousel Sample</div>
+      <h1>4 Tiny Habits That Fixed My Focus</h1>
+      <p class="sub">
+        5-slide vertical TikTok slideshow created by <strong>Hoang Manh Dung</strong> — designed with a curiosity-gap hook, consistent candid lifestyle visuals, punchy scannable copy, and a save-driven CTA.
+      </p>
+    </header>
+
+    <section class="stage">
+      <div class="phone" id="phone">
+        <img id="slideImg" src="slide_1.jpg" alt="TikTok Slide 1" />
+        <div class="counter" id="counter">1 / 5</div>
+        <button class="nav-btn nav-prev" id="prevBtn" aria-label="Previous slide">&#8249;</button>
+        <button class="nav-btn nav-next" id="nextBtn" aria-label="Next slide">&#8250;</button>
+      </div>
+      <div class="controls" id="dots"></div>
+    </section>
+
+    <h2>All 5 Slides at a Glance (Click Any Slide)</h2>
+    <div class="grid" id="grid"></div>
+
+    <footer class="footer">
+      Also see my 9:16 short-form vertical video sample:
+      <a href="../dont-let-me-in/">“Don’t Let Me In.” (Interactive 13.5s Short)</a> ·
+      <a href="https://github.com/hoangdung04" target="_blank" rel="noopener">GitHub Portfolio</a>
+    </footer>
+  </div>
+
+  <script>
+    const slides = ["slide_1.jpg", "slide_2.jpg", "slide_3.jpg", "slide_4.jpg", "slide_5.jpg"];
+    let idx = 0;
+    const imgEl = document.getElementById("slideImg");
+    const counterEl = document.getElementById("counter");
+    const dotsEl = document.getElementById("dots");
+    const gridEl = document.getElementById("grid");
+
+    function render() {
+      imgEl.src = slides[idx];
+      imgEl.alt = `TikTok Slide ${idx + 1}`;
+      counterEl.textContent = `${idx + 1} / ${slides.length}`;
+      [...dotsEl.children].forEach((d, i) => d.classList.toggle("active", i === idx));
+      [...gridEl.children].forEach((g, i) => g.classList.toggle("active", i === idx));
+    }
+
+    slides.forEach((src, i) => {
+      const dot = document.createElement("button");
+      dot.className = "dot";
+      dot.ariaLabel = `Slide ${i + 1}`;
+      dot.onclick = () => { idx = i; render(); };
+      dotsEl.appendChild(dot);
+
+      const card = document.createElement("div");
+      card.className = "thumb";
+      card.innerHTML = `<img src="${src}" alt="Slide ${i + 1}" loading="lazy" />`;
+      card.onclick = () => { idx = i; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+      gridEl.appendChild(card);
+    });
+
+    document.getElementById("prevBtn").onclick = () => { idx = (idx - 1 + slides.length) % slides.length; render(); };
+    document.getElementById("nextBtn").onclick = () => { idx = (idx + 1) % slides.length; render(); };
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") { idx = (idx - 1 + slides.length) % slides.length; render(); }
+      if (e.key === "ArrowRight") { idx = (idx + 1) % slides.length; render(); }
+    });
+    render();
+  </script>
+</body>
+</html>
