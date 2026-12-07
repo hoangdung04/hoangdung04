@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dung Hoang — Full-Stack Web, AI & Automation Developer</title>
+  <meta name="description" content="Freelance Full-Stack Web Developer (Next.js, React, Node.js, FastAPI), Google Sheets & Apps Script Automation Specialist, and Python Data Pipeline Engineer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #080c14;
+      --bg-elevated: #0f1624;
+      --bg-card: #131c2e;
+      --border: rgba(148, 163, 184, 0.14);
+      --border-hover: rgba(56, 189, 248, 0.42);
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --green: #34d399;
+      --radius: 16px;
+      --max-w: 1080px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background:
+        radial-gradient(900px 480px at 15% -10%, rgba(56, 189, 248, 0.14), transparent 60%),
+        radial-gradient(760px 420px at 90% 5%, rgba(129, 140, 248, 0.12), transparent 60%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(8, 12, 20, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      box-shadow: 0 0 12px rgba(56, 189, 248, 0.7);
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+    .nav-links a:hover { color: var(--text); }
+    .nav-cta {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--accent) !important;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .nav-cta:hover {
+      background: var(--accent);
+      color: #080c14 !important;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 84px 0 56px;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(52, 211, 153, 0.1);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      color: var(--green);
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+    .status-pill::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      box-shadow: 0 0 8px var(--green);
+    }
+    h1 {
+      font-size: clamp(2.15rem, 4.8vw, 3.45rem);
+      line-height: 1.12;
+      letter-spacing: -0.035em;
+      font-weight: 800;
+      max-width: 820px;
+      margin-bottom: 20px;
+    }
+    .gradient-text {
+      background: linear-gradient(120deg, #38bdf8 0%, #818cf8 55%, #c084fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin-bottom: 32px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 40px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.15s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-2));
+      color: #060a12;
+    }
+    .btn-secondary {
+      background: var(--bg-card);
+      border-color: var(--border);
+      color: var(--text);
+    }
+    .btn-secondary:hover { border-color: var(--border-hover); }
+
+    .metrics-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .metric-box {
+      background: rgba(19, 28, 46, 0.72);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .metric-val {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 1.15rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .metric-label {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+
+    /* Section Headings */
+    section { padding: 52px 0; }
+    .section-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-size: clamp(1.55rem, 3vw, 2.05rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      margin-bottom: 10px;
+    }
+    .section-desc {
+      color: var(--text-muted);
+      max-width: 640px;
+      margin-bottom: 28px;
+      font-size: 0.96rem;
+    }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-2px);
+    }
+    .card-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.22);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 14px;
+    }
+    .card h3 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.015em;
+    }
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      margin-bottom: 14px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tag {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(148, 163, 184, 0.09);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      color: #cbd5e1;
+    }
+
+    /* Projects */
+    .projects-stack {
+      display: grid;
+      gap: 20px;
+    }
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      display: grid;
+      gap: 20px;
+      transition: border-color 0.2s ease;
+    }
+    .project-card:hover { border-color: var(--border-hover); }
+    .project-card.has-media {
+      grid-template-columns: 1.15fr 0.85fr;
+      align-items: center;
+    }
+    .project-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .project-title {
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .project-link {
+      flex-shrink: 0;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: var(--accent);
+      padding: 5px 11px;
+      border-radius: 8px;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      background: rgba(56, 189, 248, 0.08);
+    }
+    .project-link:hover {
+      background: rgba(56, 189, 248, 0.2);
+    }
+    .project-bullets {
+      list-style: none;
+      display: grid;
+      gap: 7px;
+      margin: 12px 0 16px;
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+    .project-bullets li {
+      padding-left: 18px;
+      position: relative;
+    }
+    .project-bullets li::before {
+      content: "→";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .project-media {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #0b111e;
+    }
+    .project-media img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .labs-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin-top: 10px;
+    }
+    .lab-item {
+      display: block;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: rgba(8, 12, 20, 0.55);
+      border: 1px solid var(--border);
+      transition: border-color 0.2s ease;
+    }
+    .lab-item:hover { border-color: var(--border-hover); }
+    .lab-item strong {
+      display: block;
+      font-size: 0.93rem;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+    .lab-item span {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Contact */
+    .contact-panel {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(129, 140, 248, 0.1));
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 20px;
+      padding: 36px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .contact-panel h2 {
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+    .contact-panel p {
+      color: var(--text-muted);
+      max-width: 540px;
+      font-size: 0.95rem;
+    }
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 40px;
+      margin-top: 24px;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .footer-links {
+      display: flex;
+      gap: 18px;
+    }
+    .footer-links a:hover { color: var(--accent); }
+
+    @media (max-width: 820px) {
+      .metrics-strip { grid-template-columns: repeat(2, 1fr); }
+      .services-grid, .labs-grid { grid-template-columns: 1fr; }
+      .project-card.has-media { grid-template-columns: 1fr; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .hero { padding: 56px 0 40px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span class="brand-dot"></span>
+        <span>Hoang Manh Dung</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/hoangdung04" target="_blank" rel="noopener" class="nav-cta">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="status-pill">Available for Freelance & Remote Tasks · GMT+7</div>
+      <h1>Full-Stack Web, <span class="gradient-text">Automation &amp; AI</span> Developer</h1>
+      <p class="hero-sub">
+        I build clean web applications (Next.js, React, Node.js, FastAPI), automate repetitive business workflows in Google Sheets &amp; Python (Excel / CSV / PDF), and ship reliable AI/RAG tools—often starting with a working prototype so you can verify quality fast.
+      </p>
+      <div class="hero-actions">
+        <a href="mailto:hoangdung6226@gmail.com?subject=Project%20Inquiry" class="btn btn-primary">Email Me Directly</a>
+        <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="hoangdung6226@gmail.com">Copy Email</button>
+        <a href="https://github.com/hoangdung04" target="_blank" rel="noopener" class="btn btn-secondary">View GitHub</a>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric-box">
+          <div class="metric-val">24h</div>
+          <div class="metric-label">Typical turnaround for focused fixes &amp; scripts</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val">Full-Stack</div>
+          <div class="metric-label">Next.js, React, TypeScript, Node.js, FastAPI</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val">Automation</div>
+          <div class="metric-label">Google Apps Script, Sheets, Excel, PDF &amp; CSV</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val">AI / Data</div>
+          <div class="metric-label">RAG Chatbots, LoRA, Computer Vision &amp; GIS QA</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="section-kicker">What I Build</div>
+      <h2 class="section-title">Practical Engineering, Zero Over-Complication</h2>
+      <p class="section-desc">Focused on fast, maintainable deliverables for startups, agencies, and solo founders.</p>
+
+      <div class="services-grid">
+        <article class="card">
+          <div class="card-icon">&lt;/&gt;</div>
+          <h3>Web Apps, Landing Pages &amp; Bug Fixes</h3>
+          <p>Responsive landing pages, admin dashboards, REST API integrations, and fast frontend/backend debugging without bloated dependencies.</p>
+          <div class="tags">
+            <span class="tag">Next.js</span>
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">HTML/CSS</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">fx()</div>
+          <h3>Google Sheets &amp; Apps Script Automation</h3>
+          <p>Custom triggers (<code>onFormSubmit</code>, <code>onEdit</code>, time-driven), automated Gmail &amp; PDF invoice workflows, dynamic trackers, and API syncs.</p>
+          <div class="tags">
+            <span class="tag">Google Sheets</span>
+            <span class="tag">Apps Script</span>
+            <span class="tag">Google Forms</span>
+            <span class="tag">Webhooks</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">.py</div>
+          <h3>Python Data, Excel &amp; PDF Pipelines</h3>
+          <p>Batch-cleaning messy CSV/Excel workbooks, extracting structured tables from PDFs, automated reporting scripts, and lightweight web data workflows.</p>
+          <div class="tags">
+            <span class="tag">Python</span>
+            <span class="tag">pandas</span>
+            <span class="tag">openpyxl</span>
+            <span class="tag">pdfplumber</span>
+            <span class="tag">FastAPI</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">AI</div>
+          <h3>AI / RAG Assistants &amp; Annotation Tools</h3>
+          <p>Document Q&amp;A chatbots, structured GraphRAG retrieval, model evaluation/benchmark UIs, and high-precision browser annotation workflows.</p>
+          <div class="tags">
+            <span class="tag">RAG</span>
+            <span class="tag">LoRA / QLoRA</span>
+            <span class="tag">HTML5 Canvas</span>
+            <span class="tag">Computer Vision</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-kicker">Selected Work</div>
+      <h2 class="section-title">Featured Engineering Projects</h2>
+      <p class="section-desc">Real codebases covering real-time web simulation, full-stack commerce, AI/RAG systems, and workflow automation.</p>
+
+      <div class="projects-stack">
+        <article class="project-card">
+          <div>
+            <div class="project-header">
+              <h3 class="project-title">1. PlanBench (P-149) — AMR/AGV Path &amp; Motion Planning Simulator</h3>
+              <a href="https://github.com/AI20K-Build-Phase-Cohort-3/P-149" target="_blank" rel="noopener" class="project-link">GitHub Repo ↗</a>
+            </div>
+            <ul class="project-bullets">
+              <li>Real-time 60 FPS HTML5 Canvas occupancy-grid simulator handling static and dynamic obstacles for autonomous mobile robots.</li>
+              <li>Implemented <strong>A*, RRT*, BFS, Dijkstra, Theta*</strong> global planners paired with <strong>DWA / TEB</strong> local replanners.</li>
+              <li>Full-stack architecture featuring Next.js 16 + React 19 UI, FastAPI backend, headless CSV/JSON benchmark runner, leaderboard, and OpenAPI docs.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Next.js 16</span>
+              <span class="tag">React 19</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">Python</span>
+              <span class="tag">NumPy</span>
+              <span class="tag">Vitest / pytest</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card has-media">
+          <div>
+            <div class="project-header">
+              <h3 class="project-title">2. TourVN — Tour Management &amp; AI RAG Booking Platform</h3>
+              <a href="https://github.com/hoangdung04/tour-management" target="_blank" rel="noopener" class="project-link">GitHub Repo ↗</a>
+            </div>
+            <ul class="project-bullets">
+              <li>Full-stack travel platform with Admin CRM Dashboard managing tours, categories, orders, user roles, and blog content.</li>
+              <li>Integrated real-time customer support chat (<strong>Socket.IO</strong>) and a <strong>RAG AI Travel Assistant</strong> for instant itinerary Q&amp;A.</li>
+              <li>End-to-end client browsing, cart, and booking workflow with clean REST APIs.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">React (Vite)</span>
+              <span class="tag">Node.js / Express</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Socket.IO</span>
+              <span class="tag">RAG AI</span>
+            </div>
+          </div>
+          <div class="project-media">
+            <img src="tour_manager_cover.png" alt="TourVN Tour Management and AI RAG Booking Dashboard Preview" loading="lazy" />
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-header">
+              <h3 class="project-title">3. AI, LLM &amp; Computer Vision Engineering Labs</h3>
+            </div>
+            <p style="color: var(--text-muted); font-size: 0.92rem;">Reproducible Python pipelines focused on evaluation gates, structured retrieval, and vision workflows.</p>
+            <div class="labs-grid">
+              <a class="lab-item" href="https://github.com/hoangdung04/Day21_2A202601213_HoangManhDung" target="_blank" rel="noopener">
+                <strong>LoRA / QLoRA Fine-Tuning ↗</strong>
+                <span>Three-baseline regression-gate LLM fine-tuning pipeline in Python.</span>
+              </a>
+              <a class="lab-item" href="https://github.com/hoangdung04/Day20_2A202601213_HoangManhDung" target="_blank" rel="noopener">
+                <strong>Multi-Agent Workflows ↗</strong>
+                <span>Coordinated multi-agent orchestration and task handoff architecture.</span>
+              </a>
+              <a class="lab-item" href="https://github.com/hoangdung04/Day19_2A202601213_HoangManhDung" target="_blank" rel="noopener">
+                <strong>GraphRAG Retrieval ↗</strong>
+                <span>Graph-enhanced retrieval-augmented generation for connected documents.</span>
+              </a>
+              <a class="lab-item" href="https://github.com/hoangdung04/FaceRecognition" target="_blank" rel="noopener">
+                <strong>FaceRecognition Pipeline ↗</strong>
+                <span>Computer vision detection and embedding comparison workflow in Python.</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-header">
+              <h3 class="project-title">4. RoofLabel Studio &amp; Office Automation Workflows</h3>
+            </div>
+            <ul class="project-bullets">
+              <li><strong>RoofLabel Studio:</strong> Dual-viewport synchronized RGB + DSM HTML5 Canvas GIS annotation web app with real-time QA checks and COCO/PNG mask export.</li>
+              <li><strong>Google Workspace Automation:</strong> Automated Forms → Sheets → Gmail / PDF / XML triggers eliminating manual copy-paste for operations teams.</li>
+              <li><strong>Python Batch Processing:</strong> Reliable <code>pandas</code>, <code>openpyxl</code>, and <code>pdfplumber</code> utilities for merging, validating, and transforming multi-file Excel &amp; PDF datasets.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Google Apps Script</span>
+              <span class="tag">Python</span>
+              <span class="tag">HTML5 Canvas</span>
+              <span class="tag">COCO / GeoJSON</span>
+              <span class="tag">Excel / PDF</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-panel">
+        <div>
+          <h2>Need a fast prototype, script, or web fix?</h2>
+          <p>Send over your brief or spreadsheet/repo link. I reply quickly (GMT+7) and can often share a working sample or technical plan up front.</p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:hoangdung6226@gmail.com?subject=Freelance%20Project%20Inquiry" class="btn btn-primary">hoangdung6226@gmail.com</a>
+          <a href="https://t.me/hoangdung2004" target="_blank" rel="noopener" class="btn btn-secondary">Telegram: @hoangdung2004</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 Hoang Manh Dung · Vietnam (GMT+7)</div>
+      <div class="footer-links">
+        <a href="https://github.com/hoangdung04" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:hoangdung6226@gmail.com">Email</a>
+        <a href="https://t.me/hoangdung2004" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const copyBtn = document.getElementById('copyEmailBtn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        const email = copyBtn.getAttribute('data-email');
+        try {
+          await navigator.clipboard.writeText(email);
+          const original = copyBtn.textContent;
+          copyBtn.textContent = 'Copied ✓';
+          setTimeout(() => { copyBtn.textContent = original; }, 1800);
+        } catch {
+          window.location.href = 'mailto:' + email;
+        }
+      });
+    }
+  </script>
+</body>
+</html>

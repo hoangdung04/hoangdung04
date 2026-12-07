@@ -1,0 +1,845 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dung Hoang — Scriptwriter, SEO Writer &amp; Short-Form Video Editor</title>
+  <meta name="description" content="Creative portfolio of Dung Hoang: retention-driven YouTube &amp; TikTok scripts, e-commerce SEO articles, SaaS landing page copy, and vertical short-form video edits." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #faf8f4;
+      --surface: #ffffff;
+      --surface-soft: #f3efe7;
+      --ink: #171614;
+      --ink-muted: #57534e;
+      --accent: #c2410c;
+      --accent-soft: #fff1eb;
+      --border: #e7e2d9;
+      --radius: 16px;
+      --max-w: 1040px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Newsreader', Georgia, 'Times New Roman', serif;
+      letter-spacing: -0.015em;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 244, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.28rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-tag {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-btn {
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #fff !important;
+      font-weight: 600;
+      font-size: 0.86rem;
+    }
+    .nav-btn:hover { background: var(--accent); }
+
+    /* Hero */
+    .hero {
+      padding: 76px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+    .availability {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: #166534;
+      background: #ecfdf5;
+      border: 1px solid #bbf7d0;
+      padding: 5px 13px;
+      border-radius: 999px;
+      margin-bottom: 22px;
+    }
+    .availability::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #16a34a;
+    }
+    .hero h1 {
+      font-size: clamp(2.35rem, 5vw, 3.65rem);
+      line-height: 1.08;
+      font-weight: 600;
+      max-width: 820px;
+      margin-bottom: 20px;
+    }
+    .hero h1 em {
+      color: var(--accent);
+      font-style: italic;
+    }
+    .hero-sub {
+      font-size: 1.06rem;
+      color: var(--ink-muted);
+      max-width: 650px;
+      margin-bottom: 30px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.18s ease;
+    }
+    .btn-dark {
+      background: var(--ink);
+      color: #fff;
+    }
+    .btn-dark:hover { background: var(--accent); }
+    .btn-outline {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--ink);
+    }
+    .btn-outline:hover { border-color: var(--ink); }
+
+    .pillar-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+    }
+    .pillar strong {
+      display: block;
+      font-size: 0.96rem;
+      margin-bottom: 4px;
+    }
+    .pillar span {
+      font-size: 0.86rem;
+      color: var(--ink-muted);
+    }
+
+    /* Sections */
+    section { padding: 56px 0; }
+    .section-eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+    .section-title {
+      font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+      line-height: 1.15;
+      margin-bottom: 10px;
+    }
+    .section-lead {
+      color: var(--ink-muted);
+      max-width: 640px;
+      margin-bottom: 28px;
+      font-size: 0.97rem;
+    }
+
+    /* Video & Visual Demos */
+    .media-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .media-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .media-preview {
+      background: #141413;
+      aspect-ratio: 9 / 12;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .media-preview video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .carousel-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 4px;
+      width: 100%;
+      height: 100%;
+      padding: 8px;
+      background: #1a1917;
+    }
+    .carousel-strip img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+    .batch-visual {
+      width: 100%;
+      height: 100%;
+      padding: 24px;
+      background: linear-gradient(155deg, #1f1c18 0%, #3a2314 100%);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .batch-num {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 3.4rem;
+      line-height: 1;
+      color: #fdba74;
+    }
+    .batch-meta {
+      font-size: 0.86rem;
+      color: #e7e5e4;
+      display: grid;
+      gap: 6px;
+    }
+    .media-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 10px;
+    }
+    .badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+    .media-body h3 {
+      font-size: 1.24rem;
+      line-height: 1.25;
+    }
+    .media-body p {
+      font-size: 0.89rem;
+      color: var(--ink-muted);
+      flex: 1;
+    }
+    .inline-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 4px;
+    }
+    .inline-link:hover { text-decoration: underline; }
+
+    /* Sample Reader Cards */
+    .reader-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .reader-top {
+      padding: 22px 26px;
+      background: var(--surface-soft);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .reader-top h3 {
+      font-size: 1.4rem;
+      line-height: 1.2;
+    }
+    .reader-meta {
+      font-size: 0.85rem;
+      color: var(--ink-muted);
+      margin-top: 4px;
+    }
+    .reader-content {
+      padding: 28px 26px;
+      font-size: 0.97rem;
+    }
+    .reader-content p { margin-bottom: 14px; }
+    .reader-content p:last-child { margin-bottom: 0; }
+    .script-beat {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 20px 0 8px;
+    }
+    .script-beat:first-child { margin-top: 0; }
+    .visual-cue {
+      display: inline;
+      background: #fef3c7;
+      color: #78350f;
+      padding: 1px 6px;
+      border-radius: 5px;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    /* Tabs for SEO & SaaS Copy */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .tab-btn {
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .tab-btn.active {
+      background: var(--ink);
+      border-color: var(--ink);
+      color: #fff;
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .seo-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 22px;
+      font-size: 0.85rem;
+    }
+    .seo-meta-grid strong { color: var(--ink); }
+    .seo-meta-grid span { color: var(--ink-muted); }
+
+    .reader-content h4 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.24rem;
+      margin: 20px 0 8px;
+      color: var(--ink);
+    }
+    .reader-content ul, .reader-content ol {
+      margin: 8px 0 16px 20px;
+      color: var(--ink);
+    }
+    .reader-content li { margin-bottom: 6px; }
+    .callout-block {
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      background: var(--bg);
+      border-radius: 0 10px 10px 0;
+      margin: 14px 0 18px;
+    }
+
+    /* Process */
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+    }
+    .step-num {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    .step-card h3 {
+      font-size: 1.15rem;
+      margin-bottom: 6px;
+    }
+    .step-card p {
+      font-size: 0.89rem;
+      color: var(--ink-muted);
+    }
+
+    /* Contact */
+    .contact-card {
+      background: #171614;
+      color: #faf8f4;
+      border-radius: 20px;
+      padding: 38px 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .contact-card h2 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+    }
+    .contact-card p {
+      color: #d6d3d1;
+      max-width: 520px;
+      font-size: 0.95rem;
+    }
+    .contact-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .btn-light {
+      background: #faf8f4;
+      color: #171614;
+    }
+    .btn-light:hover { background: #fed7aa; }
+    .btn-ghost {
+      background: transparent;
+      border-color: rgba(250, 248, 244, 0.28);
+      color: #faf8f4;
+    }
+    .btn-ghost:hover { border-color: #faf8f4; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 26px 0 40px;
+      color: var(--ink-muted);
+      font-size: 0.85rem;
+    }
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (max-width: 860px) {
+      .pillar-bar, .media-grid, .process-grid, .seo-meta-grid {
+        grid-template-columns: 1fr;
+      }
+      .nav-links a:not(.nav-btn) { display: none; }
+      .hero { padding: 52px 0 36px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">
+        <span>Dung Hoang</span>
+        <span class="brand-tag">Creative Portfolio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#video">Short-Form Video</a>
+        <a href="#scripts">YouTube Scripts</a>
+        <a href="#seo">SEO &amp; Copy</a>
+        <a href="#contact" class="nav-btn">Get in Touch</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="availability">Available for Freelance &amp; Retainer Work · 24–48h Turnaround</div>
+      <h1>Retention-First Scripts, <em>Search-Ready Content</em> &amp; Scroll-Stopping Short-Form Video.</h1>
+      <p class="hero-sub">
+        I help YouTube channels, content creators, and e-commerce brands publish consistently—combining sharp storytelling hooks, clean SEO structure, and high-retention vertical edits ready for TikTok, Reels, and Shorts.
+      </p>
+      <div class="hero-actions">
+        <a href="mailto:hoangdung6226@gmail.com?subject=Content%20%2F%20Video%20Project%20Inquiry" class="btn btn-dark">Email Me</a>
+        <button type="button" class="btn btn-outline" id="copyEmailBtn" data-email="hoangdung6226@gmail.com">Copy Email</button>
+        <a href="#video" class="btn btn-outline">Browse Samples ↓</a>
+      </div>
+
+      <div class="pillar-bar">
+        <div class="pillar">
+          <strong>YouTube &amp; TikTok Scripting</strong>
+          <span>Comedic history, explainer hooks, visual gags, and retention beats written for narration.</span>
+        </div>
+        <div class="pillar">
+          <strong>SEO Blogs &amp; SaaS Copy</strong>
+          <span>Intent-matched outlines, clean H2/H3 hierarchy, internal links, and conversion-focused landing pages.</span>
+        </div>
+        <div class="pillar">
+          <strong>Short-Form Video &amp; Carousels</strong>
+          <span>9:16 Reels/Shorts/TikTok editing, pacing, captions, sound design, and swipe-through slideshows.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="video">
+      <div class="section-eyebrow">Visual &amp; Short-Form Samples</div>
+      <h2 class="section-title">Short-Form Video, Reels &amp; TikTok Carousels</h2>
+      <p class="section-lead">Playable previews built for vertical feeds—focused on the first 2-second hook, clean captions, and tight pacing.</p>
+
+      <div class="media-grid">
+        <article class="media-card">
+          <div class="media-preview">
+            <video controls playsinline preload="metadata" poster="../demos/dont-let-me-in/poster.png">
+              <source src="../demos/dont-let-me-in/dont_let_me_in_daydream.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="media-body">
+            <span class="badge">9:16 Short-Form Edit</span>
+            <h3>"Don't Let Me In" — Atmospheric Thriller Short</h3>
+            <p>Vertical micro-story edit focused on suspense pacing, visual beat cuts, sound tension, and retention-driven framing.</p>
+            <a href="../demos/dont-let-me-in/" target="_blank" rel="noopener" class="inline-link">Open Fullscreen Demo ↗</a>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <div class="media-preview">
+            <div class="carousel-strip">
+              <img src="../demos/tiktok-slideshows/slide_1.jpg" alt="TikTok Carousel Hook Slide 1" loading="lazy" />
+              <img src="../demos/tiktok-slideshows/slide_2.jpg" alt="TikTok Carousel Story Slide 2" loading="lazy" />
+              <img src="../demos/tiktok-slideshows/slide_3.jpg" alt="TikTok Carousel Value Slide 3" loading="lazy" />
+            </div>
+          </div>
+          <div class="media-body">
+            <span class="badge">TikTok Photo Carousel</span>
+            <h3>5-Slide Organic Swipe Storytelling Pack</h3>
+            <p>Native-feeling TikTok slideshow format crafted around relatable hooks, readable mobile typography, and soft-CTA slide progression.</p>
+            <a href="../demos/tiktok-slideshows/" target="_blank" rel="noopener" class="inline-link">Preview Interactive Carousel ↗</a>
+          </div>
+        </article>
+
+        <article class="media-card">
+          <div class="media-preview">
+            <div class="batch-visual">
+              <div>
+                <div style="font-size:0.75rem; text-transform:uppercase; letter-spacing:0.1em; color:#fdba74; margin-bottom:8px;">Client Case Study</div>
+                <div class="batch-num">24</div>
+                <div style="font-size:1.05rem; font-weight:600; margin-top:4px;">Vertical 9:16 Shorts Delivered</div>
+              </div>
+              <div class="batch-meta">
+                <div>✓ Consistent template &amp; caption timing</div>
+                <div>✓ Clean audio sync &amp; punchy SFX beats</div>
+                <div>✓ Delivered on schedule · Approved on first pass</div>
+              </div>
+            </div>
+          </div>
+          <div class="media-body">
+            <span class="badge">Batch Production</span>
+            <h3>High-Volume YouTube Shorts &amp; Reels Series</h3>
+            <p>Produced a full 24-episode vertical series for an international client—maintaining visual consistency, tight comedic timing, and zero missed deadlines.</p>
+            <span class="inline-link" style="color: var(--ink-muted); cursor: default;">Client-approved · Private channel assets</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="scripts">
+      <div class="section-eyebrow">YouTube Scriptwriting Sample</div>
+      <h2 class="section-title">Written to Be Spoken—With Built-In Visual Beats</h2>
+      <p class="section-lead">Every script pairs conversational narration with explicit editor cues so animators and editors can cut fast without guessing.</p>
+
+      <div class="reader-box">
+        <div class="reader-top">
+          <div>
+            <h3>The ENTIRE History of the Vikings (300-Word Opening)</h3>
+            <div class="reader-meta">Style: Comedic 2D Animated History (OverSimplified / Historically pacing) · Spec Sample</div>
+          </div>
+          <span class="badge">YouTube Narration</span>
+        </div>
+        <div class="reader-content">
+          <div class="script-beat">[0:00–0:30 — THE HOOK]</div>
+          <p>
+            Picture this. It is June 8th, 793 AD. You are a peaceful English monk living on Lindisfarne—a tiny island off the coast of Northumbria.
+            <span class="visual-cue">[VISUAL: Chubby 2D monk peacefully sipping tea next to a giant glowing pile of gold chalices]</span>
+            You have zero walls, zero guards, and roughly forty pounds of solid gold sitting out in the open because, hey, nobody would be rude enough to rob a church, right?
+          </p>
+          <p>
+            <span class="visual-cue">[VISUAL: Record scratch. A sleek wooden longship slams onto the beach at 40 mph]</span>
+            Wrong. Meet the Vikings.
+          </p>
+          <p>
+            First, let's kill the biggest lie Hollywood sold you: Vikings did not wear horned helmets.
+            <span class="visual-cue">[VISUAL: 2D Viking wearing huge plastic horns gets smacked by a flying red "NO" stamp]</span>
+            That was invented in 1876 by an opera costume designer for Richard Wagner. Try fighting in a shield wall with giant handlebars bolted to your skull—congratulations, you just handed the enemy a steering wheel for your face.
+            <span class="visual-cue">[VISUAL: Enemy calmly grabs the horns and steers the Viking into a tree]</span>
+          </p>
+          <p>
+            Second, "Viking" wasn't even a nationality. It was a verb. Most Scandinavians were just chilly farmers growing turnips and arguing about whose goat ate whose roof.
+            <span class="visual-cue">[VISUAL: Angry farmer yelling at a goat standing on a turf roof]</span>
+            "Going a-viking" literally meant clocking in for a summer road trip of piracy, trading, and aggressive property redistribution.
+          </p>
+
+          <div class="script-beat">[0:30–1:15 — SEGMENT 1: WHY THEY LEFT HOME]</div>
+          <p>
+            So why did a bunch of eighth-century farmers suddenly become Europe's worst nightmare? Two simple reasons: terrible real estate and incredible carpentry.
+          </p>
+          <p>
+            Scandinavia had brutal winters, rocky soil, and one brutal inheritance rule: the oldest son got the farm, and every younger brother got a pat on the back and a pointy stick.
+            <span class="visual-cue">[VISUAL: Eldest brother lounging in a cozy cottage while three younger brothers stand in a blizzard holding one stick]</span>
+            If you wanted land, silver, or a wife, you didn't stay home—you built a boat.
+          </p>
+          <p>
+            And oh boy, did they build a boat. The Viking longship was the Swiss Army knife of medieval warfare: light enough to carry overland, sturdy enough to cross the North Atlantic, and shallow enough to sail straight up inland rivers right to your front porch.
+            <span class="visual-cue">[VISUAL: Longship cheerfully paddling down a tiny creek past a horrified French peasant]</span>
+          </p>
+          <p>
+            Which brings us back to those poor monks on Lindisfarne—who were about to kick off three hundred years of absolute European chaos.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="seo">
+      <div class="section-eyebrow">SEO &amp; Conversion Copywriting Samples</div>
+      <h2 class="section-title">Clear, Research-Backed Copy That Ranks &amp; Converts</h2>
+      <p class="section-lead">Switch between a structured e-commerce SEO article and a B2B SaaS landing page spec sample below.</p>
+
+      <div class="reader-box">
+        <div class="reader-top">
+          <div>
+            <h3>Writing Samples</h3>
+            <div class="reader-meta">Human-edited structure · Zero fluff · Ready for Google Docs / CMS publishing</div>
+          </div>
+          <div class="tabs" role="tablist">
+            <button type="button" class="tab-btn active" data-tab="seo-blog" role="tab" aria-selected="true">1. E-Commerce SEO Blog</button>
+            <button type="button" class="tab-btn" data-tab="saas-copy" role="tab" aria-selected="false">2. SaaS Landing Page</button>
+          </div>
+        </div>
+
+        <div class="reader-content">
+          <div class="tab-panel active" id="tab-seo-blog">
+            <div class="seo-meta-grid">
+              <div><strong>Target Keyword:</strong> <span>how to reduce cart abandonment on shopify</span></div>
+              <div><strong>Search Intent:</strong> <span>Informational / Actionable (Store owners)</span></div>
+              <div><strong>Meta Title:</strong> <span>5 Fixes to Reduce Cart Abandonment on Shopify (Without Discounts)</span></div>
+              <div><strong>Meta Description:</strong> <span>Losing 7 out of 10 Shopify shoppers at checkout? Fix surprise shipping fees, slow guest checkout, and weak recovery emails.</span></div>
+            </div>
+
+            <h4>Why Most Shopify Carts Die on the Shipping Screen</h4>
+            <p>
+              According to Baymard Institute's benchmark across 49 checkout studies, roughly <strong>70% of online shopping carts are abandoned</strong> before payment goes through. Most store owners assume the problem is price and immediately throw a 10% pop-up coupon at the leak.
+            </p>
+            <p>
+              That usually trains customers to wait for discounts without fixing the real friction. In almost half of abandoned sessions, shoppers leave because <strong>extra costs—shipping, duties, or handling fees—appear for the first time at checkout</strong>. Below are three fast changes you can make inside Shopify this week before touching your margins.
+            </p>
+
+            <h4>1. Show Real Shipping Costs Before the Cart Page</h4>
+            <p>
+              Do not wait until Step 2 of checkout to tell a buyer that shipping costs $12. Add a flat-rate note or live free-shipping progress bar directly inside the slide-out cart drawer (<em>"Add $14 more for free tracked shipping"</em>).
+            </p>
+            <ul>
+              <li><strong>Best practice:</strong> Fold part of your average shipping cost into product pricing if margins allow, then set your free-shipping threshold ~15% above your current Average Order Value (AOV).</li>
+              <li><strong>Quick check:</strong> Test your store on mobile in an incognito tab. If you have to enter a full street address just to see shipping, you are losing mobile buyers.</li>
+            </ul>
+
+            <h4>2. Turn Off Forced Account Creation and Enable Express Wallets</h4>
+            <p>
+              Requiring a password before someone can give you their credit card is a conversion killer—especially on mobile traffic coming from TikTok or Instagram ads. Inside <strong>Shopify Settings → Checkout</strong>, keep customer accounts <strong>optional</strong> and enable <strong>Shop Pay, Apple Pay, and PayPal</strong>. <em>(Internal Link Cue: Shopify Mobile Checkout Speed Checklist)</em>
+            </p>
+
+            <h4>3. Time Your Recovery Emails Around Intent, Not Panic</h4>
+            <ol>
+              <li><strong>Hour 1 (Helpful reminder):</strong> Plain-text style email showing exact cart items, a direct return-to-cart link, and a simple reply prompt for sizing or shipping questions.</li>
+              <li><strong>Hour 24 (Social proof):</strong> Highlight 2–3 real customer reviews or a short product demo clip addressing the #1 hesitation for that category.</li>
+              <li><strong>Hour 72 (Final perk, optional):</strong> Reserve a small incentive—like free shipping—strictly for first-time buyers who still have not converted.</li>
+            </ol>
+          </div>
+
+          <div class="tab-panel" id="tab-saas-copy">
+            <div class="seo-meta-grid">
+              <div><strong>Format:</strong> <span>B2B SaaS Landing Page (Spec Copy for <em>ClipVault</em>)</span></div>
+              <div><strong>Target Audience:</strong> <span>E-commerce marketing managers &amp; growth leads</span></div>
+            </div>
+
+            <div class="callout-block">
+              <div class="script-beat" style="margin-top:0;">HERO SECTION</div>
+              <h4 style="margin-top:4px;">Turn Scattered Customer Videos Into High-Converting Product Pages</h4>
+              <p style="margin-bottom:8px;">Curate UGC, TikTok demos, and creator reviews in one library—then embed lightning-fast shoppable video widgets anywhere on your store without slowing down page load.</p>
+              <p style="font-size:0.88rem; color: var(--ink-muted);"><strong>Primary CTA:</strong> Start Free 14-Day Trial (No credit card required) &nbsp;·&nbsp; <strong>Secondary CTA:</strong> See a Live Storefront Example</p>
+            </div>
+
+            <h4>Problem → Solution</h4>
+            <p>
+              <strong>Your best sales pitch is already sitting in your tagged posts—and nobody on your product page sees it.</strong> Marketing teams spend thousands sourcing creator clips, only to bury them in Google Drive folders or upload heavy MP4s that hurt mobile load speed and SEO rankings.
+            </p>
+            <p>
+              ClipVault pulls approved clips straight from TikTok, Instagram, and YouTube into a searchable workspace, compresses them automatically for instant playback, and lets you tag products in two clicks.
+            </p>
+
+            <h4>Core Features</h4>
+            <ul>
+              <li><strong>Curate and Approve in One Dashboard:</strong> Filter creator clips by product SKU, campaign, or usage-rights status—so your team never publishes an expired UGC license.</li>
+              <li><strong>Zero Page-Speed Penalty:</strong> Lazy-loaded adaptive streaming keeps your product pages under 100 KB on initial load, protecting mobile conversions and Core Web Vitals.</li>
+              <li><strong>Track Revenue Per Clip, Not Just Views:</strong> Connect to Shopify or GA4 to see which exact 15-second product demo drives add-to-carts and completed checkouts.</li>
+            </ul>
+
+            <div class="callout-block" style="margin-bottom:0;">
+              <strong>Bottom CTA:</strong> Stop letting great video content collect dust in folders. Launch your first curated product gallery in under 10 minutes → <em>Build Your First Video Gallery Free</em>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-eyebrow">Simple Workflow</div>
+      <h2 class="section-title">Easy to Work With, Async-Friendly</h2>
+      <div class="process-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3>Reference &amp; Voice Match</h3>
+          <p>Share 1–2 links to your favorite channels, articles, or edits so I nail the exact pacing, humor, and tone from draft one.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3>Fast Test Deliverable</h3>
+          <p>Start with a single article, 300-word script opening, or test short before scaling to weekly retainers or bulk batches.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3>Clean, Publish-Ready Handoff</h3>
+          <p>Delivered in organized Google Docs (with meta tags &amp; visual cues) or crisp 9:16 / 16:9 MP4 files—on time, every week.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="contact-card">
+        <div>
+          <h2>Looking for a reliable writer or short-form editor?</h2>
+          <p>Send your brief, channel link, or topic list—I'm happy to start with a quick trial piece and turn it around within 24–48 hours.</p>
+        </div>
+        <div class="contact-btns">
+          <a href="mailto:hoangdung6226@gmail.com?subject=Creative%20Project%20Inquiry" class="btn btn-light">hoangdung6226@gmail.com</a>
+          <a href="https://t.me/hoangdung2004" target="_blank" rel="noopener" class="btn btn-ghost">Telegram: @hoangdung2004</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 Dung Hoang · Scriptwriting, SEO Content &amp; Short-Form Video · GMT+7</div>
+      <div>Discord: <strong>hoangdung0691_77316</strong> · Email: <strong>hoangdung6226@gmail.com</strong></div>
+    </div>
+  </footer>
+
+  <script>
+    const copyBtn = document.getElementById('copyEmailBtn');
+    if (copyBtn) {
+      copyBtn.addEventListener('click', async () => {
+        const email = copyBtn.getAttribute('data-email');
+        try {
+          await navigator.clipboard.writeText(email);
+          const original = copyBtn.textContent;
+          copyBtn.textContent = 'Copied ✓';
+          setTimeout(() => { copyBtn.textContent = original; }, 1800);
+        } catch {
+          window.location.href = 'mailto:' + email;
+        }
+      });
+    }
+
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-tab');
+        document.querySelectorAll('.tab-btn').forEach((b) => {
+          b.classList.remove('active');
+          b.setAttribute('aria-selected', 'false');
+        });
+        document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
+        const panel = document.getElementById('tab-' + target);
+        if (panel) panel.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
