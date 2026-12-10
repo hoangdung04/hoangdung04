@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Storyboard — AI Singing / Drama VSL Ad (Pheromone Bar Soap) | Dung Hoang</title>
+  <meta name="description" content="Scene-by-scene Meta Ads storyboard for AI Singing / Drama VSL pheromone bar soap brief — by Dung Hoang." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --surface: #131722;
+      --surface-2: #191f2e;
+      --border: #262f45;
+      --ink: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --blue: #38bdf8;
+      --green: #22c55e;
+      --red: #ef4444;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+
+    /* Top Header */
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 13, 18, 0.92);
+      backdrop-filter: blur(12px);
+      position: sticky;
+      top: 0;
+      z-index: 30;
+    }
+    .nav {
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand { font-weight: 800; font-size: 1rem; display: flex; align-items: center; gap: 10px; }
+    .pill {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+    }
+    .nav-links { display: flex; gap: 14px; font-size: 0.86rem; color: var(--muted); }
+    .nav-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { color: var(--ink); }
+
+    /* Hero */
+    .hero { padding: 54px 0 36px; border-bottom: 1px solid var(--border); }
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+    h1 {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: clamp(2rem, 4.2vw, 3.1rem);
+      line-height: 1.12;
+      margin-bottom: 14px;
+    }
+    .lead { color: var(--muted); max-width: 780px; font-size: 1rem; margin-bottom: 26px; }
+
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+    .spec-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 18px;
+    }
+    .spec-label { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 4px; }
+    .spec-val { font-size: 0.96rem; font-weight: 700; color: var(--ink); }
+
+    /* Keyframe Gallery */
+    .section { padding: 40px 0; }
+    .section-title {
+      font-family: 'Newsreader', Georgia, serif;
+      font-size: 1.65rem;
+      margin-bottom: 6px;
+    }
+    .section-sub { color: var(--muted); font-size: 0.93rem; margin-bottom: 22px; }
+    .keyframe-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .kf-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+    .kf-card img {
+      width: 100%;
+      aspect-ratio: 9 / 14;
+      object-fit: cover;
+      display: block;
+      background: #090b10;
+    }
+    .kf-cap {
+      padding: 12px 14px;
+      font-size: 0.82rem;
+    }
+    .kf-cap strong { display: block; color: var(--accent); margin-bottom: 2px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    .kf-cap span { color: var(--muted); }
+
+    /* Scene Cards */
+    .scene-list { display: grid; gap: 18px; }
+    .scene-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+    .scene-head {
+      background: var(--surface-2);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .scene-id { display: flex; align-items: center; gap: 10px; font-weight: 800; font-size: 1rem; }
+    .scene-num {
+      background: var(--accent);
+      color: #090b10;
+      font-size: 0.76rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .scene-tag {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--blue);
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+    .scene-time { font-family: monospace; font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+
+    .scene-body {
+      padding: 20px 22px;
+      display: grid;
+      grid-template-columns: 1.05fr 1.15fr;
+      gap: 18px;
+    }
+    .scene-body.has-thumb {
+      grid-template-columns: 190px 1fr 1fr;
+    }
+    .scene-thumb {
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #090b10;
+      align-self: start;
+    }
+    .scene-thumb img { width: 100%; aspect-ratio: 9 / 14; object-fit: cover; display: block; }
+
+    .col-block { display: grid; gap: 14px; align-content: start; }
+    .field-label {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.09em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    .field-label.blue { color: var(--blue); }
+    .field-label.green { color: var(--green); }
+    .field-text { font-size: 0.91rem; color: #e2e8f0; }
+    .lyric-box {
+      background: rgba(255, 255, 255, 0.03);
+      border-left: 3px solid var(--accent);
+      padding: 10px 14px;
+      border-radius: 0 10px 10px 0;
+      font-family: 'Newsreader', Georgia, serif;
+      font-style: italic;
+      font-size: 1rem;
+      color: #ffffff;
+    }
+
+    /* Audio & Pacing Notes */
+    .notes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .note-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .note-box h3 { font-size: 1rem; margin-bottom: 8px; color: var(--accent); }
+    .note-box p { font-size: 0.89rem; color: var(--muted); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 46px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    footer a { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+    @media (max-width: 900px) {
+      .spec-grid, .keyframe-grid, .notes-grid { grid-template-columns: repeat(2, 1fr); }
+      .scene-body, .scene-body.has-thumb { grid-template-columns: 1fr; }
+      .scene-thumb { max-width: 240px; }
+    }
+    @media (max-width: 560px) {
+      .spec-grid, .keyframe-grid, .notes-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <span>Dung Hoang</span>
+        <span class="pill">Trial Task Storyboard</span>
+      </div>
+      <div class="nav-links">
+        <a href="#keyframes">Keyframes</a>
+        <a href="#storyboard">16 Scenes</a>
+        <a href="#pacing">Edit Strategy</a>
+        <a href="../../creative/" target="_blank">Portfolio ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow">AI Singing / Drama VSL Editor — Trial Task Submission</div>
+      <h1>"The Delivery Room" — Pheromone Bar Soap Singing Drama VSL</h1>
+      <p class="lead">
+        Complete scene-by-scene Meta Ads storyboard built for maximum 3-second thumbstop, emotional betrayal tension, visual product discovery, rapid social-proof escalation (Day 1 → 4 → 12), and a clean revenge payoff into the sung direct-response offer.
+      </p>
+      <div class="spec-grid">
+        <div class="spec-card">
+          <div class="spec-label">Format &amp; Target Length</div>
+          <div class="spec-val">9:16 Vertical · ~72–78 sec</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-label">Casting Compliance</div>
+          <div class="spec-val">White Protagonist · Black Baby</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-label">Hero Product</div>
+          <div class="spec-val">BRAND_NAME Pheromone Bar Soap</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-label">Pacing &amp; Cut Rhythm</div>
+          <div class="spec-val">1.5–2.8s Visual Beats · -14 LUFS</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="keyframes">
+      <h2 class="section-title">Hero Visual Keyframes (Art Direction Preview)</h2>
+      <p class="section-sub">4 generated reference frames establishing consistent character casting, cinematic lighting contrast, and Meta-scroll readability across the story arc.</p>
+      <div class="keyframe-grid">
+        <div class="kf-card">
+          <img src="./frames/frame_01_hook.jpg" alt="Scene 1 Hook Delivery Room" />
+          <div class="kf-cap">
+            <strong>Scene 01 · 0:00–0:04</strong>
+            <span>Hook — Delivery room shock &amp; guilty friend in corner</span>
+          </div>
+        </div>
+        <div class="kf-card">
+          <img src="./frames/frame_02_soap.jpg" alt="Scene 8 Car Dome Light Soap Reveal" />
+          <div class="kf-cap">
+            <strong>Scene 09 · 0:34–0:39</strong>
+            <span>Product Reveal — Dome light car unboxing &amp; scent realization</span>
+          </div>
+        </div>
+        <div class="kf-card">
+          <img src="./frames/frame_03_club.jpg" alt="Scene 11 Club Escalation" />
+          <div class="kf-cap">
+            <strong>Scene 12 · 0:49–0:53</strong>
+            <span>Social Proof Peak — Day 12 VIP club wave-in &amp; phones out</span>
+          </div>
+        </div>
+        <div class="kf-card">
+          <img src="./frames/frame_04_lawyer.jpg" alt="Scene 13 Lawyer Payoff" />
+          <div class="kf-cap">
+            <strong>Scene 14 · 0:59–1:04</strong>
+            <span>Emotional Climax — Calm refusal at divorce signing</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="storyboard">
+      <h2 class="section-title">Scene-by-Scene Production Storyboard (16 Scenes)</h2>
+      <p class="section-sub">Every scene maps the exact shot, on-screen visual + caption/SFX cues, verbatim lyric line covered, and Meta Ads direct-response rationale.</p>
+
+      <div class="scene-list">
+        <!-- SCENE 1 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 01</span><span>HOOK — Delivery Room Shock</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">0–3s Thumbstop</span><span class="scene-time">0:00 – 0:04</span></div>
+          </div>
+          <div class="scene-body has-thumb">
+            <div class="scene-thumb"><img src="./frames/frame_01_hook.jpg" alt="Delivery room hook" /></div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">3 rapid micro-cuts: (1) Tight over-the-shoulder of smiling doctor handing bundle, (2) Medium close-up on white father's excited face tilting down, (3) Hard punch-in zoom on his frozen shock holding a Black newborn baby.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Cool clinical hospital lighting. Bold yellow/white subtitle right above chest safe zone: <strong>"AND THE BABY WASN'T MINE."</strong> Audio: subtle heart-monitor beep → record-scratch / deep sub-bass drop on the reveal.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Delivery room. The doctor smiled… 'congratulations.' Put the baby in my arms… and the baby wasn't mine."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Instant visual contrast (white father + Black newborn) communicates the entire plot twist even with <strong>sound OFF</strong> on Meta feeds. High-stakes betrayal creates an irresistible curiosity loop in under 3 seconds.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 2 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 02</span><span>VERSE 1 — The Guilty Best Friend</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Betrayal Reveal</span><span class="scene-time">0:04 – 0:10</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Rack-focus pull from the white protagonist's stunned face past the baby to the blurred hospital corner, snapping sharp onto his Black male best friend staring nervously at the floor.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Beat kicks in (Suno emotional R&amp;B/country-rap groove). Subtle dark vignette tightens around the friend in the corner as he shifts his eyes away. Crisp 3-word synced lyrics at lower-center.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Delivery room, the doctor smiled, 'congratulations, it's a boy,' put him in my arms and I looked down at my joy. The baby wasn't mine, I could see it right away, and in the corner, my best friend… couldn't look my way."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Pays off the hook immediately by naming the villain ("my best friend") while locking the viewer into the sung rhythm. Rack-focus directs the viewer's eye without needing cluttered arrows.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 3 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 03</span><span>VERSE 2A — The Couch Bum vs. Wall of Cologne</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Problem Setup</span><span class="scene-time">0:10 – 0:15</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Fast flashback whip-pan: (1) Best friend sprawled playing video games on the protagonist's couch with pizza boxes, (2) Quick cut to the protagonist's bathroom shelf lined with 12 expensive cologne bottles, (3) Wife walking right past him toward the living room.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Warm domestic flashback grade. Subtle floating tag over the cologne wall: <em>"$1,200+ in cologne"</em> (visualizes the failed old solution). Crisp whoosh SFX on whip-pan.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Him and me since nine, two years on my couch, no job, no rent to pay, me? A whole wall of cologne… and my wife still walked his way."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Plants the core DTC marketing enemy early: <strong>expensive cologne didn't work</strong>. Viewers immediately wonder: <em>"How did a broke guy on the couch steal his wife?"</em></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 4 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 04</span><span>VERSE 2B — The Whispered Clue</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Mechanism Tease</span><span class="scene-time">0:15 – 0:19</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Moody low-angle shot from the dark staircase railing looking into a dimly lit kitchen; wife leaning close to the friend's neck, protagonist frozen half-hidden on the stairs.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Music ducks slightly for a breathy whispered vocal emphasis on <em>"Babe… you smell so good."</em> Italicized floating caption in soft amber, then hard cut to the protagonist's hurt expression on <em>"Not to me, though."</em></div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"One night I came downstairs, heard her, low and slow, 'Babe… you smell so good.' Not to me, though."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Creates an audio pattern interrupt (ducked music + whispered line) and introduces the exact product mechanism (<strong>scent attraction</strong>) organically inside the drama.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 5 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 05</span><span>VERSE 3A — She Drives Off</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Rock Bottom</span><span class="scene-time">0:19 – 0:23</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Exterior driveway wide shot shifting to a tight shot through the front window: wife buckling the baby seat into the back, climbing into the passenger seat next to the friend, and pulling away.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Desaturated overcast blue tones to amplify isolation. Subtle car-door slam + engine pull-away SFX layered under the vocal beat.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Two days later she buckled the baby in… and rode off next to him,"</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Hits the emotional rock-bottom moment fast (only 4 seconds) so viewers stay deeply invested in seeing the protagonist's comeback.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 6 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 06</span><span>VERSE 3B — The 3 AM Bank Statement Clue</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Brand Name Drop</span><span class="scene-time">0:23 – 0:28</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Dark bedroom lit only by phone/laptop glow (3:00 AM digital clock visible), punching into an animated macro close-up of a scrolling credit card statement highlighting a recurring monthly line item.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Clean UI overlay zooms onto the statement row glowing amber: <strong>"BRAND_NAME — Recurring Monthly Charge"</strong>. Subtle digital ping + heavy bass hit on <em>"That hit hard."</em></div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"couldn't sleep, went through my statements, three a.m., 'BRAND_NAME,' every month, on my card… I paid for the thing that took my wife. That hit hard."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">First natural <strong>BRAND_NAME</strong> impression happens at ~0:25 inside a funny-painful twist ("he paid for it on his own card!"), making the brand name unforgettable without feeling like an ad yet.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 7 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 07</span><span>VERSE 4 — The 8:45 AM Porch Heist</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Action Pattern Interrupt</span><span class="scene-time">0:28 – 0:34</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">3 snappy thriller cuts (1.8s each): (1) Delivery van dropping a small parcel on a front porch, (2) Protagonist pulling hoodie up &amp; cap low inside parked car, (3) Handheld tracking shot sprinting across the lawn, grabbing the box, and vanishing before the blinds part.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Kinetic timestamp badge in top corner: <strong>"8:45 AM"</strong>. Rhythmic snare/hi-hat energy rises; fast footsteps + cardboard grab SFX.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Delivery van at his place, a quarter to nine, little box on the porch… with a charge that's mine. Hood up, hat low, I was over that lawn, snatched it off the porch, and before he looked out, I was gone."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">High-energy mid-ad pattern interrupt right at the 30-second mark (where most Meta ads lose retention) turns passive sadness into active heist momentum.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 8 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 08</span><span>VERSE 5A — Dome Light Product Reveal</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Hero Product Shot</span><span class="scene-time">0:34 – 0:39</span></div>
+          </div>
+          <div class="scene-body has-thumb">
+            <div class="scene-thumb"><img src="./frames/frame_02_soap.jpg" alt="Car dome light soap reveal" /></div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Tight interior car shot: warm overhead dome light clicks ON, hands rip packing tape cleanly, macro hero close-up of the matte-black pheromone bar soap, cutting to protagonist inhaling it with wide-eyed realization.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Crisp tape-rip SFX + subtle golden light flare off the soap bar. Clean callout pill: <strong>"PHEROMONE BAR SOAP"</strong> (first unmistakable visual of the physical SKU).</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Dome light on, ripped the tape off, one little bar, put my nose to it… that's him, that's the scent, in my car."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Delivers the "Aha!" sensory payoff. Showing a tactile, physical unboxing under dramatic dome light makes the bar soap feel premium, mysterious, and immediately desirable.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 9 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 09</span><span>VERSE 5B — The Science &amp; Differentiator</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Value Prop &amp; Mechanism</span><span class="scene-time">0:39 – 0:44</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Over-the-shoulder shot at dawn desk with laptop glowing, cutting to a sleek motion-UI zoom on the product landing page &amp; clean animated duration graphic ("8–12 HOURS ON SKIN").</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Warm sunrise light creeping across the room. Animated kinetic badge comparing: <span style="color:#ef4444;">✗ Spray Cologne (fades fast)</span> vs <span style="color:#22c55e;">✓ Pheromone Bar (8–12h skin bond)</span>.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Home, laptop open, read that site till the sun came on, eight to twelve hours on your skin… she don't smell cologne, she smells a man."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Educates the buyer on <strong>why a bar beats spray cologne</strong> (8–12 hr longevity + natural skin chemistry) using crisp visual proof without breaking the narrative flow.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 10 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 10</span><span>VERSE 6A — Day 1 Coffee Shop</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Social Proof #1</span><span class="scene-time">0:44 – 0:47</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Bright sunlit café medium shot: sharp, fresh-faced protagonist grabs coffee; quick macro tilt down onto the cup rotating to reveal a handwritten name + phone number/heart.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Color palette shifts from dark/moody to vibrant, warm aspirational tones! Top-left kinetic counter snaps in: <strong>"DAY 01"</strong> with crisp pop SFX.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Day one, the barista wrote her name on my cup."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Visual tone shift signals the protagonist's transformation immediately. Starting with a relatable, believable micro-win ("Day 1") builds credibility before bigger claims.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 11 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 11</span><span>VERSE 6B — Day 4 Office Head-Turn</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Social Proof #2</span><span class="scene-time">0:47 – 0:49</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Smooth gimbal tracking shot following the protagonist walking through glass office doors in slow-motion as coworkers at desks simultaneously glance up and double-take.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Counter flips cleanly with whoosh SFX: <strong>"DAY 04"</strong>. Crisp upbeat percussion kicks in to accelerate the montage pace.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Day four, I walked in and the whole office looked up."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Fast 2-second escalation keeps dopamine high and visually demonstrates effortless confidence and presence in everyday settings.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 12 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 12</span><span>VERSE 6C — Day 12 Nightclub Peak</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Social Proof Peak</span><span class="scene-time">0:49 – 0:53</span></div>
+          </div>
+          <div class="scene-body has-thumb">
+            <div class="scene-thumb"><img src="./frames/frame_03_club.jpg" alt="Day 12 nightclub scene" /></div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">High-energy night exterior: wide shot of packed club line → smooth speed-ramp push-in as the bouncer unhooks the velvet rope waving him in → quick cut inside as heads turn and phones rise.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Counter slams in gold: <strong>"DAY 12"</strong>. Subtle camera-shutter flashes + bass pulse synced to the beat.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Day twelve, the club line wrapped around the block, bouncer waved me in, phones out, the whole room stopped."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Completes the classic Rule-of-Three escalation (Day 1 → Day 4 → Day 12), fulfilling the buyer's aspirational fantasy right before the emotional climax.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 13 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 13</span><span>VERSE 7A — The Lawyer's Office Freeze</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Tension Peak</span><span class="scene-time">0:53 – 0:59</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Clean conference room two-shot: crisp white shirt protagonist sits composed across from his ex-wife. Tight close-up on her pen hovering 1 inch above the signature line, then cutting to her inhaling slowly and touching his forearm.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Music strips back to sparse dramatic chords so her dialogue hits hard. Soft highlight on <em>"Babe… what is that?"</em> and <em>"I want you back."</em></div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"Lawyer called, 'papers are ready,' so I showed up right on time, she leaned in to sign… then stopped, pen hanging over the line. Breathed in slow, 'babe… what is that?' her hand on my arm, 'Let's not do this… I want you back, I'll come home.'"</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Full-circle narrative proof: the exact person who left him is instantly pulled back by the scent alone—proving product potency through drama rather than boring claims.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 14 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 14</span><span>VERSE 7B — The Cold "No." &amp; Walkout</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Emotional Payoff</span><span class="scene-time">0:59 – 1:04</span></div>
+          </div>
+          <div class="scene-body has-thumb">
+            <div class="scene-thumb"><img src="./frames/frame_04_lawyer.jpg" alt="Lawyer office walkout" /></div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Dead-center eye-level close-up on protagonist delivering a calm, unbothered <strong>"No."</strong> → sharp insert shot of his pen signing cleanly → wide shot standing up and walking out the glass doors while she sits stunned.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">1-second beat drop silence on <strong>"NO."</strong> (giant bold white word center-screen), followed by a crisp pen-scratch SFX and victorious chord swell as he walks out.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"I looked her in the eyes and I said, 'No.' Signed my name, stood up… and I let her go."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Massive cathartic payoff that triggers shares, saves, and comments on Meta ("Respect!" / "Best ad I've seen all year"), driving down CPMs via organic engagement.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 15 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 15</span><span>OUTRO — Address Changed, Roles Reversed</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Comedic Punchline</span><span class="scene-time">1:04 – 1:08</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">Split-beat visual comedy: (1) Protagonist smugly tapping "Update Shipping Address" on phone → crisp BRAND_NAME box landing on HIS clean doorstep, (2) Quick cut to the ex-best friend looking sloppy on a worn couch with empty snack wrappers.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Clean UI toast pop-up: <strong>"✓ Shipping Address Updated"</strong>. Upbeat bounce rhythm bridges smoothly into the sung product pitch.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"That night I changed the address, every refill lands at my door, and him? Without the soap, he's just a bum on a couch once more."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Reinforces the subscription/refill model naturally and delivers a hilarious final punchline proving <em>the soap was the entire unfair advantage</em>.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- SCENE 16 -->
+        <article class="scene-card">
+          <div class="scene-head">
+            <div class="scene-id"><span class="scene-num">SCENE 16</span><span>SUNG PITCH — Direct-Response Offer &amp; CTA</span></div>
+            <div style="display:flex;gap:8px;align-items:center;"><span class="scene-tag">Conversion CTA</span><span class="scene-time">1:08 – 1:16</span></div>
+          </div>
+          <div class="scene-body">
+            <div class="col-block">
+              <div>
+                <div class="field-label">The Shot</div>
+                <div class="field-text">High-contrast studio product showcase: macro slow-motion water/lather splash over the pheromone bar soap → crisp 6-bar bundle layout ("Buy 3, Get 3") → clean pulsing CTA end-card.</div>
+              </div>
+              <div>
+                <div class="field-label blue">What's On Screen</div>
+                <div class="field-text">Bold clean Direct-Response graphic stack (safe zone centered): <strong>BRAND_NAME • AlphaX Pheromone Soap</strong> · <strong>BUY 3, GET 3 FREE</strong> · <strong>30-Day Money-Back Guarantee</strong> · Animated downward arrow: <strong>TAP LINK BELOW</strong>.</div>
+              </div>
+            </div>
+            <div class="col-block">
+              <div>
+                <div class="field-label">Lyric / Line Covered</div>
+                <div class="lyric-box">"It's BRAND_NAME, pheromone soap, not a spray, AlphaX in the lather, turning heads all day. Buy three, get three, thirty days or your money back, tap the link below, order it on your own card… BRAND_NAME."</div>
+              </div>
+              <div>
+                <div class="field-label green">Why It Works</div>
+                <div class="field-text">Seamless transition from entertainment to irresistible offer (Buy 3 Get 3 + 30-day risk reversal). Closing callback joke (<em>"order it on your own card"</em>) keeps viewers watching through the final CTA frame.</div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="pacing">
+      <h2 class="section-title">Execution &amp; Meta Ads Editing Notes</h2>
+      <p class="section-sub">How I would execute this brief end-to-end in CapCut / Premiere + AI Video &amp; Audio tools for maximum ROAS.</p>
+      <div class="notes-grid">
+        <div class="note-box">
+          <h3>1. Audio &amp; Vocal Clarity (-14 LUFS)</h3>
+          <p>Generate the sung track in Suno with clear vocal stem separation; duck BGM -3dB during whispered lines ("you smell so good") and hard-mute for 0.8s on the "No." payoff so every lyric lands crisply on mobile speakers.</p>
+        </div>
+        <div class="note-box">
+          <h3>2. Visual Pacing (Zero Dead Frames)</h3>
+          <p>Enforce a visual change every 1.5–2.8 seconds (angle shift, punch-in zoom, UI statement overlay, or Day 1→4→12 counter). Keep all captions inside the 9:16 Meta Reels/Feed safe zone above the bottom CTA bar.</p>
+        </div>
+        <div class="note-box">
+          <h3>3. Easy Modular Hook Testing</h3>
+          <p>Structure Scene 01 (0:00–0:04) as a swappable hook module so the media-buying team can A/B test 3 visual hooks (Delivery Room / 3 AM Credit Card / Porch Heist) on the exact same body &amp; sung pitch.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>Prepared by <strong>Hoang Manh Dung</strong> · AI Singing / Drama VSL Editor Trial Task</div>
+      <div><a href="../../creative/" target="_blank">View Creative Portfolio ↗</a> · <a href="mailto:hoangdung6226@gmail.com">hoangdung6226@gmail.com</a></div>
+    </footer>
+  </main>
+</body>
+</html>
