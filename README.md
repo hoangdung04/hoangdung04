@@ -14,7 +14,6 @@ Freelance developer specializing in **Full-Stack Web Apps (Next.js / React / Nod
   - Interactive Web UI + Pygame Desktop Simulator + Headless CSV/JSON Benchmark Runner & Leaderboard + Swagger/OpenAPI
 
 ### 2. [Tour Management & AI RAG Travel Booking Web App](https://github.com/hoangdung04/tour-management)
-![Tour Management Cover](tour_manager_cover.png)
 - **Tech Stack:** React (Vite), Node.js / Express, MongoDB, Socket.IO, RAG AI Chatbot, REST API
 - **Highlights:**
   - Full-stack Tour Management system with Admin CRM Dashboard (tours, categories, orders, accounts, roles, articles)
