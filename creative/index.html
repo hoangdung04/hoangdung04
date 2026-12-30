@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dung Hoang — Short-Form &amp; YouTube Video Editor</title>
-  <meta name="description" content="Video editing portfolio of Dung Hoang: Reels, TikTok, YouTube Shorts, long-form pacing, beat-sync cuts, motion graphics, thumbnails &amp; scriptwriting." />
-  <meta property="og:title" content="Dung Hoang — Short-Form &amp; YouTube Video Editor" />
-  <meta property="og:description" content="Video editing portfolio: Reels, TikTok, YouTube Shorts, long-form pacing, beat-sync edits, motion graphics &amp; thumbnails." />
+  <title>Dung Hoang — 3D AI Cinema, Short-Form &amp; YouTube Video Editor</title>
+  <meta name="description" content="Creative & 3D AI video portfolio of Dung Hoang: Meshy AI Z-Axis Awards 3D short films, Reels, TikTok, YouTube Shorts, motion graphics, Wix Gameix 3D games & scripts." />
+  <meta property="og:title" content="Dung Hoang — 3D AI Cinema, Short-Form &amp; YouTube Video Editor" />
+  <meta property="og:description" content="Meshy AI Z-Axis Awards 3D short films, high-retention Reels/Shorts/TikTok, motion demos & playable 3D web games." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,500&display=swap" rel="stylesheet" />
@@ -564,10 +564,119 @@
       gap: 12px;
     }
 
+    /* Meshy AI 3D Cinema Dark Showcase Block */
+    .cinema-band {
+      background: linear-gradient(150deg, #0d1017 0%, #17131e 55%, #1c1512 100%);
+      color: #faf8f4;
+      border-radius: 24px;
+      padding: 34px 28px;
+      margin-bottom: 36px;
+      border: 1px solid rgba(251, 146, 60, 0.25);
+      box-shadow: 0 24px 60px rgba(23, 22, 20, 0.14);
+    }
+    .cinema-band .section-eyebrow {
+      color: #fb923c;
+    }
+    .cinema-band .section-title {
+      color: #faf8f4;
+    }
+    .cinema-band .section-lead {
+      color: #d6d3d1;
+      margin-bottom: 24px;
+    }
+    .cinema-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .cinema-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .cinema-card:hover {
+      border-color: rgba(251, 146, 60, 0.5);
+      transform: translateY(-2px);
+    }
+    .cinema-video-wrap {
+      aspect-ratio: 16 / 9;
+      background: #05070b;
+    }
+    .cinema-video-wrap video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .cinema-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      flex: 1;
+    }
+    .cinema-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(251, 146, 60, 0.18);
+      border: 1px solid rgba(251, 146, 60, 0.35);
+      color: #fdba74;
+    }
+    .cinema-body h3 {
+      font-size: 1.28rem;
+      line-height: 1.22;
+      color: #fff;
+    }
+    .cinema-body p {
+      font-size: 0.88rem;
+      color: #d6d3d1;
+      flex: 1;
+    }
+    .cinema-chip {
+      font-size: 0.74rem;
+      font-weight: 600;
+      color: #e7e5e4;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .games-cross-banner {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .games-cross-banner h3 {
+      font-size: 1.32rem;
+      margin-bottom: 4px;
+    }
+    .games-cross-banner p {
+      font-size: 0.9rem;
+      color: var(--ink-muted);
+      max-width: 620px;
+    }
+
     @media (max-width: 860px) {
-      .pillar-bar, .media-grid, .media-grid-2, .featured-video-card, .process-grid, .seo-meta-grid {
+      .pillar-bar, .media-grid, .media-grid-2, .featured-video-card, .process-grid, .seo-meta-grid, .cinema-grid {
         grid-template-columns: 1fr;
       }
+      .cinema-band { padding: 24px 18px; }
       .nav-links a:not(.nav-btn) { display: none; }
       .hero { padding: 52px 0 36px; }
     }
@@ -581,9 +690,10 @@
         <span class="brand-tag">Creative Portfolio</span>
       </a>
       <nav class="nav-links">
+        <a href="#meshy3d">3D AI Cinema</a>
         <a href="#video">Short-Form Video</a>
-        <a href="#scripts">YouTube Scripts</a>
-        <a href="#seo">SEO &amp; Copy</a>
+        <a href="#scripts">Scripts</a>
+        <a href="../#games">Wix 3D Games ↗</a>
         <a href="#contact" class="nav-btn">Get in Touch</a>
       </nav>
     </div>
@@ -591,29 +701,76 @@
 
   <main class="container">
     <section class="hero">
-      <div class="availability">Available for Freelance &amp; Retainer Work · 24–48h Turnaround</div>
-      <h1>Short-Form &amp; AI Video Editor — <em>Scroll-Stopping Edits</em> Built for Retention.</h1>
+      <div class="availability">Available for Freelance &amp; Retainer Work · Meshy AI Z-Axis Approved · 24–48h Turnaround</div>
+      <h1>Short-Form, 3D CGI &amp; AI Video Editor — <em>Scroll-Stopping Visuals</em> Built for Retention.</h1>
       <p class="hero-sub">
-        I edit Reels, Shorts, TikToks, gaming montages, product launch demos and AI-assisted ads for creators and DTC brands—tight hooks, beat-synced pacing, clean captions and sound design. Async-friendly with 24–48h turnaround.
+        I produce approved Meshy AI 3D short films, high-retention Reels/Shorts/TikToks, gaming &amp; sports montages, and product launch demos—plus 6+ published 3D/2.5D web games for Wix's Gameix platform. Async-friendly with 24–48h turnaround.
       </p>
       <div class="hero-actions">
         <a href="mailto:hoangdung6226@gmail.com?subject=Content%20%2F%20Video%20Project%20Inquiry" class="btn btn-dark">Email Me</a>
+        <a href="#meshy3d" class="btn btn-outline">Watch 3D AI Cinema ↓</a>
+        <a href="../#games" class="btn btn-outline">Play Wix 3D Games ↗</a>
         <button type="button" class="btn btn-outline" id="copyEmailBtn" data-email="hoangdung6226@gmail.com">Copy Email</button>
-        <a href="#video" class="btn btn-outline">Browse Samples ↓</a>
       </div>
 
       <div class="pillar-bar">
         <div class="pillar">
-          <strong>Short-Form Video Editing</strong>
-          <span>9:16 Reels/Shorts/TikTok and gaming edits—hooks, beat-sync pacing, captions, SFX and color.</span>
+          <strong>3D AI Cinema (Meshy AI)</strong>
+          <span>Z-Axis Awards approved 3D short films, custom worlds, mecha reveals, and cinematic sound design.</span>
         </div>
         <div class="pillar">
-          <strong>AI Video &amp; Ad Creatives</strong>
-          <span>AI-assisted ads, scene-by-scene ad storyboards, and 16:9 product launch motion demos.</span>
+          <strong>Short-Form &amp; Ad Editing</strong>
+          <span>9:16 Reels/Shorts/TikTok, viral commentary, sports hype, beat-sync pacing, and Meta ad creatives.</span>
         </div>
         <div class="pillar">
-          <strong>Scripts &amp; Copy (Bonus)</strong>
-          <span>YouTube narration scripts with visual cues, plus SEO and landing page copy samples below.</span>
+          <strong>3D Games &amp; Scripts (Bonus)</strong>
+          <span>6 live playable web games published on Wix Gameix, plus YouTube scripts &amp; SEO copy below.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="meshy3d" style="padding-bottom: 12px;">
+      <div class="cinema-band">
+        <div class="section-eyebrow">Official Approved Entries · Meshy AI Z-Axis Awards</div>
+        <h2 class="section-title">3D AI World-Building &amp; CGI Short Films</h2>
+        <p class="section-lead">End-to-end 3D asset generation in Meshy AI combined with cinematic camera choreography, atmospheric compositing, pacing, and layered sound design—approved for Meshy's Z-Axis Awards &amp; Build-in-Public Rewards.</p>
+
+        <div class="cinema-grid">
+          <article class="cinema-card">
+            <div class="cinema-video-wrap">
+              <video controls playsinline preload="metadata" poster="../demos/meshy-3d/golden_lotus_poster.jpg">
+                <source src="../demos/meshy-3d/golden_lotus_citadel.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="cinema-body">
+              <span class="cinema-badge">Z-Axis Awards · Approved Entry</span>
+              <h3>Golden Lotus Citadel — 3D CGI Short Film</h3>
+              <p>48-second architectural 3D cinema piece built around custom Meshy AI temple &amp; pagoda structures, warm volumetric lighting, rhythmic camera sweeps, and orchestral SFX.</p>
+              <div class="chip-row">
+                <span class="cinema-chip">16:9 Cinema · 48s</span>
+                <span class="cinema-chip">Meshy AI 3D</span>
+                <span class="cinema-chip">World-Building</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="cinema-card">
+            <div class="cinema-video-wrap">
+              <video controls playsinline preload="metadata" poster="../demos/meshy-3d/aurelia_poster.jpg">
+                <source src="../demos/meshy-3d/aurelia_abyss.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="cinema-body">
+              <span class="cinema-badge">Meshy AI · 3D Sci-Fi Showcase</span>
+              <h3>Aurelia Abyss — Underwater Spire &amp; Colonnade</h3>
+              <p>Atmospheric 48-second 3D sci-fi environment reel showcasing monumental abyssal spires, deep-sea lighting mood, seamless transitions, and immersive soundscape.</p>
+              <div class="chip-row">
+                <span class="cinema-chip">16:9 Cinema · 48s</span>
+                <span class="cinema-chip">3D Environment</span>
+                <span class="cinema-chip">Sound Design</span>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -711,15 +868,15 @@
 
         <article class="media-card">
           <div class="media-preview">
-            <video controls playsinline preload="metadata" poster="../demos/dont-let-me-in/poster.png">
-              <source src="../demos/dont-let-me-in/dont_let_me_in_daydream.mp4" type="video/mp4" />
+            <video controls playsinline preload="metadata" poster="../demos/meshy-3d/unit04_poster.jpg">
+              <source src="../demos/meshy-3d/unit04_mecha_short.mp4" type="video/mp4" />
             </video>
           </div>
           <div class="media-body">
-            <span class="badge">9:16 Narrative Short</span>
-            <h3>"Don't Let Me In" — Atmospheric Thriller Short</h3>
-            <p>Vertical micro-story edit focused on suspense pacing, visual beat cuts, sound tension, and retention-driven framing.</p>
-            <a href="../demos/dont-let-me-in/" target="_blank" rel="noopener" class="inline-link">Open Fullscreen Demo ↗</a>
+            <span class="badge">Meshy AI Z-Axis · Approved 9:16</span>
+            <h3>UNIT-04 Mecha — 3D Asset-to-Short Showcase</h3>
+            <p>Approved Z-Axis Awards vertical Short taking a custom 3D mecha from Meshy workspace to dramatic reveal—paired with kinetic captions, fast pacing, and punchy SFX.</p>
+            <span class="inline-link" style="color: var(--ink-muted); cursor: default;">9:16 Vertical · Meshy 3D · Kinetic Captions</span>
           </div>
         </article>
       </div>
@@ -827,6 +984,15 @@
           <a href="../demos/pheromone-soap-storyboard/" target="_blank" rel="noopener" class="inline-link">Open Full Storyboard ↗</a>
         </div>
       </article>
+
+      <div class="games-cross-banner">
+        <div>
+          <span class="badge" style="margin-bottom:8px;">Commissioned · Wix / Gameix Launch</span>
+          <h3>Play My 6 Published 3D &amp; 2.5D Web Games</h3>
+          <p>Beyond video editing, I design and ship complete 3D/2.5D browser games for Wix's Gameix platform—including <em>Saltmarsh Bastion</em>, <em>Tempo Tram</em>, <em>Vowelfall</em>, <em>Kilnwell</em>, and <em>Causeway Tactics</em>.</p>
+        </div>
+        <a href="../#games" class="btn btn-dark">Explore Live Games ↗</a>
+      </div>
     </section>
 
     <section id="scripts">

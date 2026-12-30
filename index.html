@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dung Hoang — Full-Stack Web, AI & Automation Developer</title>
-  <meta name="description" content="Freelance Full-Stack Web Developer (Next.js, React, Node.js, FastAPI), Google Sheets & Apps Script Automation Specialist, and Python Data Pipeline Engineer." />
+  <title>Dung Hoang — Full-Stack Web, 3D Games &amp; AI Automation</title>
+  <meta name="description" content="Freelance Full-Stack Web Developer, Wix Gameix 3D Game Creator (6+ live web games), Meshy AI 3D Creator, and Google Sheets / Python Automation Engineer." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -379,6 +379,136 @@
       color: var(--text-muted);
     }
 
+    /* Wix / Gameix 3D Games Showcase */
+    .games-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+    .game-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .game-card:hover {
+      border-color: var(--border-hover);
+      transform: translateY(-3px);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    .game-thumb {
+      position: relative;
+      aspect-ratio: 16 / 9;
+      background: #0a0f1c;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+    .game-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+    .game-card:hover .game-thumb img {
+      transform: scale(1.04);
+    }
+    .game-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(8, 12, 20, 0.82);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      color: var(--green);
+      backdrop-filter: blur(8px);
+    }
+    .game-badge.wip {
+      border-color: rgba(129, 140, 248, 0.5);
+      color: #c4b5fd;
+    }
+    .game-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      flex: 1;
+    }
+    .game-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .game-top h3 {
+      font-size: 1.08rem;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+    }
+    .game-body p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      flex: 1;
+    }
+    .game-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .more-games-bar {
+      background: rgba(19, 28, 46, 0.65);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .more-games-label {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+    }
+    .more-games-label strong {
+      color: var(--text);
+    }
+    .more-games-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .creative-banner {
+      margin-top: 18px;
+      background: linear-gradient(135deg, rgba(194, 65, 12, 0.14), rgba(129, 140, 248, 0.12));
+      border: 1px solid rgba(251, 146, 60, 0.28);
+      border-radius: 16px;
+      padding: 20px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .creative-banner h3 {
+      font-size: 1.06rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .creative-banner p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      max-width: 620px;
+    }
+
     /* Contact */
     .contact-panel {
       background: linear-gradient(135deg, rgba(56, 189, 248, 0.1), rgba(129, 140, 248, 0.1));
@@ -430,7 +560,7 @@
 
     @media (max-width: 820px) {
       .metrics-strip { grid-template-columns: repeat(2, 1fr); }
-      .services-grid, .labs-grid { grid-template-columns: 1fr; }
+      .services-grid, .labs-grid, .games-grid { grid-template-columns: 1fr; }
       .project-card.has-media { grid-template-columns: 1fr; }
       .nav-links a:not(.nav-cta) { display: none; }
       .hero { padding: 56px 0 40px; }
@@ -445,8 +575,10 @@
         <span>Hoang Manh Dung</span>
       </a>
       <nav class="nav-links">
+        <a href="#games">Wix Games</a>
         <a href="#services">Services</a>
         <a href="#projects">Projects</a>
+        <a href="./creative/">3D &amp; Video ↗</a>
         <a href="#contact">Contact</a>
         <a href="https://github.com/hoangdung04" target="_blank" rel="noopener" class="nav-cta">GitHub ↗</a>
       </nav>
@@ -455,34 +587,133 @@
 
   <main class="container">
     <section class="hero">
-      <div class="status-pill">Available for Freelance & Remote Tasks · GMT+7</div>
-      <h1>Full-Stack Web, <span class="gradient-text">Automation &amp; AI</span> Developer</h1>
+      <div class="status-pill">Available for Freelance &amp; Remote Tasks · Wix Gameix Creator · GMT+7</div>
+      <h1>Full-Stack Web, <span class="gradient-text">3D Games &amp; AI</span> Developer</h1>
       <p class="hero-sub">
-        I build clean web applications (Next.js, React, Node.js, FastAPI), automate repetitive business workflows in Google Sheets &amp; Python (Excel / CSV / PDF), and ship reliable AI/RAG tools—often starting with a working prototype so you can verify quality fast.
+        I build playable 3D/2.5D web games (<strong>6+ live games published for Wix's Gameix launch</strong>), clean Next.js/React/FastAPI apps, Meshy AI 3D pipelines, and Google Sheets &amp; Python automations—often starting with a working prototype so you can verify quality fast.
       </p>
       <div class="hero-actions">
         <a href="mailto:hoangdung6226@gmail.com?subject=Project%20Inquiry" class="btn btn-primary">Email Me Directly</a>
+        <a href="#games" class="btn btn-secondary">Play My Wix Games ↓</a>
+        <a href="./creative/" class="btn btn-secondary">3D &amp; Video Portfolio ↗</a>
         <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="hoangdung6226@gmail.com">Copy Email</button>
-        <a href="https://github.com/hoangdung04" target="_blank" rel="noopener" class="btn btn-secondary">View GitHub</a>
       </div>
 
       <div class="metrics-strip">
         <div class="metric-box">
-          <div class="metric-val">24h</div>
-          <div class="metric-label">Typical turnaround for focused fixes &amp; scripts</div>
+          <div class="metric-val">6+ Live</div>
+          <div class="metric-label">Published 3D/2.5D web games on Wix Gameix</div>
+        </div>
+        <div class="metric-box">
+          <div class="metric-val">Meshy AI</div>
+          <div class="metric-label">Z-Axis Awards approved 3D &amp; CGI creator</div>
         </div>
         <div class="metric-box">
           <div class="metric-val">Full-Stack</div>
-          <div class="metric-label">Next.js, React, TypeScript, Node.js, FastAPI</div>
+          <div class="metric-label">Next.js, React, Three.js, Node.js, FastAPI</div>
         </div>
         <div class="metric-box">
           <div class="metric-val">Automation</div>
-          <div class="metric-label">Google Apps Script, Sheets, Excel, PDF &amp; CSV</div>
+          <div class="metric-label">Google Apps Script, Python, Excel, PDF &amp; RAG</div>
         </div>
-        <div class="metric-box">
-          <div class="metric-val">AI / Data</div>
-          <div class="metric-label">RAG Chatbots, LoRA, Computer Vision &amp; GIS QA</div>
+      </div>
+    </section>
+
+    <section id="games">
+      <div class="section-kicker">Commissioned Work · Wix / Gameix Launch</div>
+      <h2 class="section-title">Playable 3D &amp; 2.5D Web Games on Wix Gameix</h2>
+      <p class="section-desc">Commissioned to design, build, QA, and ship an 8-game launch lineup on <strong>Gameix (by Wix)</strong>—combining custom Meshy AI 3D models, 60 FPS WebGL/Three.js rendering, and responsive desktop + mobile controls.</p>
+
+      <div class="games-grid">
+        <article class="game-card">
+          <div class="game-thumb">
+            <img src="demos/gameix/saltmarsh_bastion.jpg" alt="Saltmarsh Bastion — 3D Isometric Tower Defense on Wix Gameix" loading="lazy" />
+            <span class="game-badge">LIVE · PUBLISHED</span>
+          </div>
+          <div class="game-body">
+            <div class="game-top">
+              <h3>Saltmarsh Bastion</h3>
+              <span class="tag">3D Tower Defense</span>
+            </div>
+            <p>Isometric 3D strategy defense with custom Meshy 3D towers, radial build rings, multi-wave tactical maps, and a multi-phase Leviathan boss encounter.</p>
+            <div class="game-actions">
+              <a href="https://saltmarsh-bastion-24a064c3.play.gameix.ai/" target="_blank" rel="noopener" class="project-link">Play Live ↗</a>
+              <a href="https://www.gameix.ai/games/3775d05e-7a86-4937-9685-c154f90cd165" target="_blank" rel="noopener" class="project-link" style="color: var(--text-muted); border-color: var(--border); background: transparent;">Gameix Page</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-thumb">
+            <img src="demos/gameix/tempo_tram.jpg" alt="Tempo Tram — 3D Rhythm Arcade on Wix Gameix" loading="lazy" />
+            <span class="game-badge">LIVE · PUBLISHED</span>
+          </div>
+          <div class="game-body">
+            <div class="game-top">
+              <h3>Tempo Tram</h3>
+              <span class="tag">3D Rhythm Arcade</span>
+            </div>
+            <p>High-energy 3D musical tram runner with beat-synced beacons, overdrive barrier dashes, character story beats, and dual keyboard + touch controls.</p>
+            <div class="game-actions">
+              <a href="https://tempo-tram-0931c900.play.gameix.ai/" target="_blank" rel="noopener" class="project-link">Play Live ↗</a>
+              <a href="https://www.gameix.ai/games/f2c73721-efac-4348-a6cf-e9e08af39d3a" target="_blank" rel="noopener" class="project-link" style="color: var(--text-muted); border-color: var(--border); background: transparent;">Gameix Page</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-thumb">
+            <img src="demos/gameix/vowelfall.jpg" alt="Vowelfall — Word & Combo Arcade on Wix Gameix" loading="lazy" />
+            <span class="game-badge">LIVE · PUBLISHED</span>
+          </div>
+          <div class="game-body">
+            <div class="game-top">
+              <h3>Vowelfall</h3>
+              <span class="tag">Word &amp; Combo</span>
+            </div>
+            <p>Portrait-first word-chaining arcade game featuring ×4 combo multipliers, unlockable visual themes, skill badges, and 5-second zero-friction onboarding.</p>
+            <div class="game-actions">
+              <a href="https://vowelfall-7da919a4.play.gameix.ai/" target="_blank" rel="noopener" class="project-link">Play Live ↗</a>
+              <a href="https://www.gameix.ai/games/57cf1cab-f88d-4b04-865d-c496e1900227" target="_blank" rel="noopener" class="project-link" style="color: var(--text-muted); border-color: var(--border); background: transparent;">Gameix Page</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-thumb">
+            <img src="demos/gameix/causeway_tactics.jpg" alt="Causeway Tactics — 3D Isometric Tactical RPG" loading="lazy" />
+            <span class="game-badge wip">FLAGSHIP · 22×22 3D RPG</span>
+          </div>
+          <div class="game-body">
+            <div class="game-top">
+              <h3>Causeway Tactics</h3>
+              <span class="tag">3D Tactical RPG</span>
+            </div>
+            <p>Sunlit 3D isometric tactical roguelite built with 16 optimized Meshy 3D models, 22×22 InstancedMesh 60 FPS battlefields, dynamic floodgates/bridges, and a Flexible Map generator.</p>
+            <div class="game-actions">
+              <span class="tag">Three.js · InstancedMesh</span>
+              <span class="tag">16 Meshy 3D Assets</span>
+              <span class="tag">Final QA</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="more-games-bar">
+        <div class="more-games-label"><strong>+ 3 More Live Games on Wix Gameix:</strong> Click any title to play directly in browser</div>
+        <div class="more-games-links">
+          <a href="https://ridgeway-drift-5eb66dfa.play.gameix.ai/" target="_blank" rel="noopener" class="project-link">Ridgeway Drift (Racing) ↗</a>
+          <a href="https://kilnwell-5839768b.play.gameix.ai/" target="_blank" rel="noopener" class="project-link">Kilnwell (2.5D/3D Puzzle) ↗</a>
+          <a href="https://tea-tinplate-2b98527b.play.gameix.ai/" target="_blank" rel="noopener" class="project-link">Tea &amp; Tinplate (3D Cozy Sim) ↗</a>
         </div>
+      </div>
+
+      <div class="creative-banner">
+        <div>
+          <h3>Looking for my Meshy AI 3D Cinema &amp; Video Editing Showcase?</h3>
+          <p>Watch my approved Meshy AI Z-Axis Awards 3D short films (Golden Lotus Citadel, Aurelia Abyss, UNIT-04 Mecha) alongside high-retention viral Shorts and motion demos.</p>
+        </div>
+        <a href="./creative/" class="btn btn-primary">Open 3D &amp; Video Portfolio ↗</a>
       </div>
     </section>
 
